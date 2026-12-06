@@ -118,5 +118,125 @@
     "summary": "Official public departmental update.",
     "url": "https://www.incometax.gov.in/iec/foportal/help/company/return-applicable-0#taxdeductions",
     "pdf_url": ""
+  },
+  {
+    "id": "gst-0",
+    "type": "gst",
+    "source": "CBIC GST",
+    "date": "06 Dec 2026",
+    "title": "Advisories for ACES (CE&ST) Tax Payers",
+    "summary": "Official public departmental update.",
+    "url": "https://cbic-gst.gov.in/advisories-aces-tax-payers.html",
+    "pdf_url": ""
+  },
+  {
+    "id": "gst-1",
+    "type": "gst",
+    "source": "CBIC GST",
+    "date": "06 Dec 2026",
+    "title": "HSNS Act, Rules",
+    "summary": "Official public departmental update.",
+    "url": "https://taxinformation.cbic.gov.in/explore-hsns-cess",
+    "pdf_url": ""
+  },
+  {
+    "id": "gst-2",
+    "type": "gst",
+    "source": "CBIC GST",
+    "date": "06 Dec 2026",
+    "title": "Migration to Existing Tax Payers",
+    "summary": "Official public departmental update.",
+    "url": "https://cbic-gst.gov.in/migration-existing-taxpayers.html",
+    "pdf_url": ""
+  },
+  {
+    "id": "gst-3",
+    "type": "gst",
+    "source": "CBIC GST",
+    "date": "06 Dec 2026",
+    "title": "Communication to Tax Payers",
+    "summary": "Official public departmental update.",
+    "url": "https://cbic-gst.gov.in/communication-taxpayers.html",
+    "pdf_url": ""
+  },
+  {
+    "id": "gst-4",
+    "type": "gst",
+    "source": "CBIC GST",
+    "date": "06 Dec 2026",
+    "title": "CBIC GST Migration Help",
+    "summary": "Official public departmental update.",
+    "url": "https://cbic-gst.gov.in/migration-help.html",
+    "pdf_url": ""
+  },
+  {
+    "id": "gst-5",
+    "type": "gst",
+    "source": "CBIC GST",
+    "date": "06 Dec 2026",
+    "title": "GST migration(English)",
+    "summary": "Official public departmental update.",
+    "url": "https://cbic-gst.gov.in/pdf/public-notice-st-gst-last-date-eng.pdf",
+    "pdf_url": "https://cbic-gst.gov.in/pdf/public-notice-st-gst-last-date-eng.pdf"
+  },
+  {
+    "id": "gst-6",
+    "type": "gst",
+    "source": "CBIC GST",
+    "date": "06 Dec 2026",
+    "title": "GST migration(Hindi)",
+    "summary": "Official public departmental update.",
+    "url": "https://cbic-gst.gov.in/pdf/public-notice-st-gst-last-date-hindi.pdf",
+    "pdf_url": "https://cbic-gst.gov.in/pdf/public-notice-st-gst-last-date-hindi.pdf"
+  },
+  {
+    "id": "gst-7",
+    "type": "gst",
+    "source": "CBIC GST",
+    "date": "06 Dec 2026",
+    "title": "Functions of DG GST",
+    "summary": "Official public departmental update.",
+    "url": "https://cbic-gst.gov.in/functions-dggst.html",
+    "pdf_url": ""
+  },
+  {
+    "id": "gst-8",
+    "type": "gst",
+    "source": "CBIC GST",
+    "date": "06 Dec 2026",
+    "title": "FAQs and User Manual on new GST Registration",
+    "summary": "Official public departmental update.",
+    "url": "https://cbic-gst.gov.in/faqs-user-manual-new-gst-registration.html",
+    "pdf_url": ""
+  },
+  {
+    "id": "gst-9",
+    "type": "gst",
+    "source": "CBIC GST",
+    "date": "06 Dec 2026",
+    "title": "FAQs relating to GST Migration/Registration",
+    "summary": "Official public departmental update.",
+    "url": "https://cbic-gst.gov.in/advt-faq-relating-gst-migration-registration.html",
+    "pdf_url": ""
+  },
+  {
+    "id": "gst-10",
+    "type": "gst",
+    "source": "CBIC GST",
+    "date": "06 Dec 2026",
+    "title": "Input Tax Credit (English)",
+    "summary": "Official public departmental update.",
+    "url": "https://cbic-gst.gov.in/advt-input-tax-credit-english.html",
+    "pdf_url": ""
+  },
+  {
+    "id": "gst-11",
+    "type": "gst",
+    "source": "CBIC GST",
+    "date": "06 Dec 2026",
+    "title": "Input Tax Credit (Hindi)",
+    "summary": "Official public departmental update.",
+    "url": "https://cbic-gst.gov.in/advt-input-tax-credit.html",
+    "pdf_url": ""
   }
 ]
